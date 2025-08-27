@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DaisyUi Components</title>
+    <link rel="stylesheet" href="./src/output.css" />
+  </head>
+  <body class="flex flex-col gap-[10px]">
+    <div class="flex justify-center items-start gap-[10px]">
+      <!-- 1 -->
+      <button class="btn btn-neutral">Neutral</button>
+
+      <!-- 2 -->
+      <button class="btn btn-primary">Primary</button>
+
+      <!-- 3 -->
+      <button class="btn btn-secondary">Secondary</button>
+
+      <!-- 4 -->
+      <button class="btn btn-accent">Accent</button>
+
+      <!-- 6 -->
+      <button class="btn btn-info">Info</button>
+
+      <!-- 7 -->
+      <button class="btn btn-success">Success</button>
+
+      <!-- 8 -->
+      <button class="btn btn-warning">Warning</button>
+
+      <!-- 9 -->
+      <button class="btn btn-error">Error</button>
+    </div>
+
+    <!-- 10 -->
+    <div class="card bg-base-100 w-96 shadow-sm">
+      <figure>
+        <img
+          src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
+          alt="Shoes"
+        />
+      </figure>
+      <div class="card-body">
+        <h2 class="card-title">Card Title</h2>
+        <p>
+          A card component has a figure, a body part, and inside body there are
+          title and actions parts
+        </p>
+        <div class="card-actions justify-end">
+          <button class="btn btn-primary">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 11 -->
+    <div class="card w-96 bg-base-100 shadow-sm">
+      <div class="card-body">
+        <span class="badge badge-xs badge-warning">Most Popular</span>
+        <div class="flex justify-between">
+          <h2 class="text-3xl font-bold">Premium</h2>
+          <span class="text-xl">$29/mo</span>
+        </div>
+        <ul class="mt-6 flex flex-col gap-2 text-xs">
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="size-4 me-2 inline-block text-success"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 13l4 4L19 7"
+              />
+            </svg>
+            <span>High-resolution image generation</span>
+          </li>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="size-4 me-2 inline-block text-success"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 13l4 4L19 7"
+              />
+            </svg>
+            <span>Customizable style templates</span>
+          </li>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="size-4 me-2 inline-block text-success"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 13l4 4L19 7"
+              />
+            </svg>
+            <span>Batch processing capabilities</span>
+          </li>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="size-4 me-2 inline-block text-success"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 13l4 4L19 7"
+              />
+            </svg>
+            <span>AI-driven image enhancements</span>
+          </li>
+          <li class="opacity-50">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="size-4 me-2 inline-block text-base-content/50"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 13l4 4L19 7"
+              />
+            </svg>
+            <span class="line-through">Seamless cloud integration</span>
+          </li>
+          <li class="opacity-50">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="size-4 me-2 inline-block text-base-content/50"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M5 13l4 4L19 7"
+              />
+            </svg>
+            <span class="line-through">Real-time collaboration tools</span>
+          </li>
+        </ul>
+        <div class="mt-6">
+          <button class="btn btn-primary btn-block">Subscribe</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 12 -->
+    <label class="input">
+      <span class="label">https://</span>
+      <input type="text" placeholder="URL" />
+    </label>
+
+    <!-- 13 -->
+    <div class="carousel carousel-center rounded-box">
+      <div class="carousel-item">
+        <img
+          src="https://img.daisyui.com/images/stock/photo-1559703248-dcaaec9fab78.webp"
+          alt="Pizza"
+        />
+      </div>
+      <div class="carousel-item">
+        <img
+          src="https://img.daisyui.com/images/stock/photo-1565098772267-60af42b81ef2.webp"
+          alt="Pizza"
+        />
+      </div>
+      <div class="carousel-item">
+        <img
+          src="https://img.daisyui.com/images/stock/photo-1572635148818-ef6fd45eb394.webp"
+          alt="Pizza"
+        />
+      </div>
+      <div class="carousel-item">
+        <img
+          src="https://img.daisyui.com/images/stock/photo-1494253109108-2e30c049369b.webp"
+          alt="Pizza"
+        />
+      </div>
+      <div class="carousel-item">
+        <img
+          src="https://img.daisyui.com/images/stock/photo-1550258987-190a2d41a8ba.webp"
+          alt="Pizza"
+        />
+      </div>
+      <div class="carousel-item">
+        <img
+          src="https://img.daisyui.com/images/stock/photo-1559181567-c3190ca9959b.webp"
+          alt="Pizza"
+        />
+      </div>
+      <div class="carousel-item">
+        <img
+          src="https://img.daisyui.com/images/stock/photo-1601004890684-d8cbf643f5f2.webp"
+          alt="Pizza"
+        />
+      </div>
+    </div>
+
+    <!-- 14 -->
+    <fieldset class="fieldset">
+      <legend class="fieldset-legend">Page title</legend>
+      <input type="text" class="input" placeholder="My awesome page" />
+      <p class="label">You can edit page title later on from settings</p>
+    </fieldset>
+
+    <!-- 15 -->
+    <fieldset class="fieldset">
+      <legend class="fieldset-legend">Pick a file</legend>
+      <input type="file" class="file-input" />
+      <label class="label">Max size 2MB</label>
+    </fieldset>
+
+    <!-- 16 -->
+    <div class="hero bg-base-200 min-h-screen">
+      <div class="hero-content flex-col lg:flex-row">
+        <img
+          src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
+          class="max-w-sm rounded-lg shadow-2xl"
+        />
+        <div>
+          <h1 class="text-5xl font-bold">Box Office News!</h1>
+          <p class="py-6">
+            Provident cupiditate voluptatem et in. Quaerat fugiat ut assumenda
+            excepturi exercitationem quasi. In deleniti eaque aut repudiandae et
+            a id nisi.
+          </p>
+          <button class="btn btn-primary">Get Started</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 17 -->
+    <footer
+      class="footer sm:footer-horizontal bg-base-200 text-base-content p-10"
+    >
+      <nav>
+        <h6 class="footer-title">Services</h6>
+        <a class="link link-hover">Branding</a>
+        <a class="link link-hover">Design</a>
+        <a class="link link-hover">Marketing</a>
+        <a class="link link-hover">Advertisement</a>
+      </nav>
+      <nav>
+        <h6 class="footer-title">Company</h6>
+        <a class="link link-hover">About us</a>
+        <a class="link link-hover">Contact</a>
+        <a class="link link-hover">Jobs</a>
+        <a class="link link-hover">Press kit</a>
+      </nav>
+      <nav>
+        <h6 class="footer-title">Legal</h6>
+        <a class="link link-hover">Terms of use</a>
+        <a class="link link-hover">Privacy policy</a>
+        <a class="link link-hover">Cookie policy</a>
+      </nav>
+      <form>
+        <h6 class="footer-title">Newsletter</h6>
+        <fieldset class="w-80">
+          <label>Enter your email address</label>
+          <div class="join">
+            <input
+              type="text"
+              placeholder="username@site.com"
+              class="input input-bordered join-item"
+            />
+            <button class="btn btn-primary join-item">Subscribe</button>
+          </div>
+        </fieldset>
+      </form>
+    </footer>
+
+    <!-- 18 -->
+    <input
+      type="range"
+      min="0"
+      max="100"
+      value="40"
+      class="range range-accent"
+    />
+
+    <!-- 19 -->
+    <div class="avatar">
+      <div class="w-24 rounded">
+        <img
+          src="https://img.daisyui.com/images/profile/demo/batperson@192.webp"
+        />
+      </div>
+    </div>
+
+    <!-- 20 -->
+    <form class="filter">
+      <input class="btn btn-square" type="reset" value="×" />
+      <input class="btn" type="radio" name="frameworks" aria-label="Svelte" />
+      <input class="btn" type="radio" name="frameworks" aria-label="Vue" />
+      <input class="btn" type="radio" name="frameworks" aria-label="React" />
+    </form>
+
+    <!-- 21 -->
+    <div class="card card-border bg-base-100 w-96">
+      <div class="card-body">
+        <h2 class="card-title">Card Title</h2>
+        <p>
+          A card component has a figure, a body part, and inside body there are
+          title and actions parts
+        </p>
+        <div class="card-actions justify-end">
+          <button class="btn btn-primary">Buy Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- 22 -->
+    <details class="dropdown">
+      <summary class="btn m-1">open or close</summary>
+      <ul
+        class="menu dropdown-content bg-base-100 rounded-box z-1 w-52 p-2 shadow-sm"
+      >
+        <li><a>Item 1</a></li>
+        <li><a>Item 2</a></li>
+      </ul>
+    </details>
+
+    <!-- 23 -->
+    <div class="dock dock-xs">
+      <button>
+        <svg
+          class="size-[1.2em]"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+        >
+          <g fill="currentColor" stroke-linejoin="miter" stroke-linecap="butt">
+            <polyline
+              points="1 11 12 2 23 11"
+              fill="none"
+              stroke="currentColor"
+              stroke-miterlimit="10"
+              stroke-width="2"
+            ></polyline>
+            <path
+              d="m5,13v7c0,1.105.895,2,2,2h10c1.105,0,2-.895,2-2v-7"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="square"
+              stroke-miterlimit="10"
+              stroke-width="2"
+            ></path>
+            <line
+              x1="12"
+              y1="22"
+              x2="12"
+              y2="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="square"
+              stroke-miterlimit="10"
+              stroke-width="2"
+            ></line>
+          </g>
+        </svg>
+      </button>
+
+      <button class="dock-active">
+        <svg
+          class="size-[1.2em]"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+        >
+          <g fill="currentColor" stroke-linejoin="miter" stroke-linecap="butt">
+            <polyline
+              points="3 14 9 14 9 17 15 17 15 14 21 14"
+              fill="none"
+              stroke="currentColor"
+              stroke-miterlimit="10"
+              stroke-width="2"
+            ></polyline>
+            <rect
+              x="3"
+              y="3"
+              width="18"
+              height="18"
+              rx="2"
+              ry="2"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="square"
+              stroke-miterlimit="10"
+              stroke-width="2"
+            ></rect>
+          </g>
+        </svg>
+      </button>
+
+      <button>
+        <svg
+          class="size-[1.2em]"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 24 24"
+        >
+          <g fill="currentColor" stroke-linejoin="miter" stroke-linecap="butt">
+            <circle
+              cx="12"
+              cy="12"
+              r="3"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="square"
+              stroke-miterlimit="10"
+              stroke-width="2"
+            ></circle>
+            <path
+              d="m22,13.25v-2.5l-2.318-.966c-.167-.581-.395-1.135-.682-1.654l.954-2.318-1.768-1.768-2.318.954c-.518-.287-1.073-.515-1.654-.682l-.966-2.318h-2.5l-.966,2.318c-.581.167-1.135.395-1.654.682l-2.318-.954-1.768,1.768.954,2.318c-.287.518-.515,1.073-.682,1.654l-2.318.966v2.5l2.318.966c.167.581.395,1.135.682,1.654l-.954,2.318,1.768,1.768,2.318-.954c.518.287,1.073.515,1.654.682l.966,2.318h2.5l.966-2.318c.581-.167,1.135-.395,1.654-.682l2.318.954,1.768-1.768-.954-2.318c.287-.518.515-1.073.682-1.654l2.318-.966Z"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="square"
+              stroke-miterlimit="10"
+              stroke-width="2"
+            ></path>
+          </g>
+        </svg>
+      </button>
+    </div>
+
+    <!-- 24 -->
+    <input
+      type="checkbox"
+      checked="checked"
+      class="checkbox checkbox-primary"
+    />
+
+    <!-- 25 -->
+    <input
+      type="checkbox"
+      checked="checked"
+      class="checkbox checkbox-secondary"
+    />
+
+    <!-- 26 -->
+    <input type="checkbox" checked="checked" class="checkbox checkbox-accent" />
+
+    <!-- 27 -->
+    <input
+      type="checkbox"
+      checked="checked"
+      class="checkbox checkbox-neutral"
+    />
+
+    <!-- 28 -->
+    <input type="checkbox" checked="checked" class="checkbox checkbox-info" />
+
+    <!-- 29 -->
+    <input
+      type="checkbox"
+      checked="checked"
+      class="checkbox checkbox-success"
+    />
+
+    <!-- 30 -->
+    <input
+      type="checkbox"
+      checked="checked"
+      class="checkbox checkbox-warning"
+    />
+  </body>
+</html>
